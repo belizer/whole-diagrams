@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="wsNfZUU5eH3mKCzOmPtQ">
-    <mxGraphModel dx="1433" dy="1902" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1425" dy="1979" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -46,6 +46,9 @@
         <mxCell id="Nvx8wMFU-cFBHFnWKtz3-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="融合&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="80" width="120" x="820" y="110" as="geometry" />
         </mxCell>
+        <mxCell id="gY84J65tLAfXRtHs6tD1-2" edge="1" parent="1" source="Nvx8wMFU-cFBHFnWKtz3-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="gY84J65tLAfXRtHs6tD1-1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="Nvx8wMFU-cFBHFnWKtz3-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="精排" vertex="1">
           <mxGeometry height="80" width="120" x="827" y="260" as="geometry" />
         </mxCell>
@@ -57,6 +60,9 @@
         </mxCell>
         <mxCell id="Nvx8wMFU-cFBHFnWKtz3-14" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="RRF,每份文档贡献1/k+排名的分数，没有再topk排名中出现则分数为0，k值一般取60&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="80" width="120" x="1000" y="149" as="geometry" />
+        </mxCell>
+        <mxCell id="gY84J65tLAfXRtHs6tD1-1" parent="1" style="whiteSpace=wrap;html=1;" value="reranker 模型&lt;div&gt;cross encoder&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1027" y="270" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
